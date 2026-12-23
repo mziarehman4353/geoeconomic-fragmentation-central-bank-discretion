@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "figures": [
+    {
+      "figure": "Figure_1_Empirical_Evidence",
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        518.4000244140625,
+        656.6400146484375
+      ],
+      "png_dimensions_px": [
+        4320,
+        5471
+      ],
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "tiff_dpi": [
+        600.0,
+        600.0
+      ],
+      "tiff_rgb_matches_png": true,
+      "pdf_parse_and_render": "PASS",
+      "visual_inspection": "PASS"
+    },
+    {
+      "figure": "Figure_2_Mandate_Preserving_Governance",
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        518.4000244140625,
+        421.20001220703125
+      ],
+      "png_dimensions_px": [
+        4320,
+        3510
+      ],
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "tiff_dpi": [
+        600.0,
+        600.0
+      ],
+      "tiff_rgb_matches_png": true,
+      "pdf_parse_and_render": "PASS",
+      "visual_inspection": "PASS"
+    }
+  ],
+  "source_members_manifest_verified": 7,
+  "scope": "Figure generation and export checks; no new model fitting or raw-data replay."
+}

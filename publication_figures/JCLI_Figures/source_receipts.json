@@ -1,0 +1,58 @@
+[
+  {
+    "archive": "M0H_R4C25_FULL_LOCAL.zip",
+    "archive_sha256": "3af215b6ed27bfd2e53de231e5bee69dd1133dbb6f8606b5260733b2e413f35d",
+    "member": "tables/T03_all_model_metrics.csv",
+    "sha256": "8bc7f779291e53998c200ff9321af4e2f7847d75f7409e872805e68f4a236a23",
+    "bytes": 8871,
+    "manifest_match": true
+  },
+  {
+    "archive": "M0H_R4C25_FULL_LOCAL.zip",
+    "archive_sha256": "3af215b6ed27bfd2e53de231e5bee69dd1133dbb6f8606b5260733b2e413f35d",
+    "member": "tables/T05_all_association_contrasts.csv",
+    "sha256": "ac19cf30f11e7c66e7fafe79e25a87daa31af6516c563648e80d7d23221fa19c",
+    "bytes": 4597,
+    "manifest_match": true
+  },
+  {
+    "archive": "M0H_R4C25_FULL_LOCAL.zip",
+    "archive_sha256": "3af215b6ed27bfd2e53de231e5bee69dd1133dbb6f8606b5260733b2e413f35d",
+    "member": "tables/T09_producer_levels.csv",
+    "sha256": "3080c4f90ff89b199cd865db56648cc59178948f2bf80911e4dcc169f103981a",
+    "bytes": 5263,
+    "manifest_match": true
+  },
+  {
+    "archive": "M0H_R4C25_FULL_LOCAL.zip",
+    "archive_sha256": "3af215b6ed27bfd2e53de231e5bee69dd1133dbb6f8606b5260733b2e413f35d",
+    "member": "tables/T11_calendar_outcomes.csv",
+    "sha256": "e56ea49174ed28f2f7d41ae0208319ab8cab0d7a2ad747469f5e0912aed5cc76",
+    "bytes": 3142,
+    "manifest_match": true
+  },
+  {
+    "archive": "GEO_MONETARY_M1B_REVIEW.zip",
+    "archive_sha256": "acb48b0854c2de8c275a5a7fff6f8142b41f6221de4264ff9d1ee288ea8ef434",
+    "member": "MANUSCRIPT_COST_TABLE_2025.csv",
+    "sha256": "6a4adfdb7e99e92b894f7a8f3f1eb8fbc7781117c6c16b5eee063efa0461afba",
+    "bytes": 3729,
+    "manifest_match": true
+  },
+  {
+    "archive": "GEO_MONETARY_M1B_REVIEW.zip",
+    "archive_sha256": "acb48b0854c2de8c275a5a7fff6f8142b41f6221de4264ff9d1ee288ea8ef434",
+    "member": "GOVERNANCE_PROTOCOL.md",
+    "sha256": "266fd203e7e6a6558df9a14a37964f54c84b6197a22428f369671f220eb9a42e",
+    "bytes": 11755,
+    "manifest_match": true
+  },
+  {
+    "archive": "GEO_MONETARY_M1B_REVIEW.zip",
+    "archive_sha256": "acb48b0854c2de8c275a5a7fff6f8142b41f6221de4264ff9d1ee288ea8ef434",
+    "member": "trace/M1A/COMPARATIVE_MATRIX.csv",
+    "sha256": "880e6e2cab84044596c8a9d83be59563b0c704ae185f8ca55c11d2a8b8788b91",
+    "bytes": 1269,
+    "manifest_match": true
+  }
+]

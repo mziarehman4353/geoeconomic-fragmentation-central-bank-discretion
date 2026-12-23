@@ -1,0 +1,86 @@
+{
+  "checks": [
+    {
+      "artifact": "M0H_R4C25_SOURCE_INPUTS.zip",
+      "sha256": "5db09dc53c2502569d0de3e23cbd3b8e2d5d0c3cd00873685e91c40be2839f64",
+      "bytes": 6309733,
+      "verified_manifest_members": 8,
+      "status": "PASS"
+    },
+    {
+      "artifact": "C17_FULL.zip",
+      "sha256": "56f4f2bb38e6fe7127423ce75c9d4f254f277c5bbc75f64d5375135e7a3a7e66",
+      "bytes": 1396953,
+      "verified_manifest_members": 37,
+      "status": "PASS"
+    },
+    {
+      "artifact": "C23_FULL.zip",
+      "sha256": "8375623aac2dee5a15b29585da7a8047dd27f0aeee06f4bb0a4b45ce81ad02c8",
+      "bytes": 172770,
+      "verified_manifest_members": 28,
+      "status": "PASS"
+    },
+    {
+      "artifact": "C24_FULL.zip",
+      "sha256": "8f3eb69773ffd7054a048238b6098f9156157ce8705efcdc36376a36be9b8dba",
+      "bytes": 275772,
+      "verified_manifest_members": 23,
+      "status": "PASS"
+    },
+    {
+      "artifact": "C24_HISTORICAL_SOURCES.zip",
+      "sha256": "0bd78070b8977c07ddc0e5f71a2a8616e14a4128d8f5b5f9083a4a0eadb3896f",
+      "bytes": 4379751,
+      "verified_manifest_members": 27,
+      "status": "PASS"
+    },
+    {
+      "artifact": "returned/C24_REVIEW.zip",
+      "sha256": "2d0139ea94a924820612d0d4207b336e1f5560bfd4e1f7166bcf399e5e2f4789",
+      "bytes": 43073,
+      "verified_manifest_members": 18,
+      "status": "PASS"
+    },
+    {
+      "artifact": "workspace/C24_REVIEW.zip",
+      "sha256": "7bab54555275a1fcb4eb30151c6638649176809cdfb4b47f6911981c62effc09",
+      "bytes": 43073,
+      "verified_manifest_members": 18,
+      "status": "PASS"
+    },
+    {
+      "artifact": "M0H_R4C25_FULL_LOCAL.zip",
+      "sha256": "3af215b6ed27bfd2e53de231e5bee69dd1133dbb6f8606b5260733b2e413f35d",
+      "bytes": 583068,
+      "verified_manifest_members": 53,
+      "status": "PASS"
+    },
+    {
+      "artifact": "GEO_MONETARY_M1A_REVIEW.zip",
+      "sha256": "74c9a091d1839f22b98c042135aa3fba0983c24b8a304866b711c975e5b1fe48",
+      "bytes": 23700,
+      "verified_manifest_members": 9,
+      "status": "PASS"
+    },
+    {
+      "artifact": "GEO_MONETARY_M1B_REVIEW.zip",
+      "sha256": "acb48b0854c2de8c275a5a7fff6f8142b41f6221de4264ff9d1ee288ea8ef434",
+      "bytes": 485319,
+      "verified_manifest_members": 26,
+      "status": "PASS"
+    },
+    {
+      "artifact": "JCLI_Publication_Figures.zip",
+      "sha256": "fbeb03f1cc526c40c02a91a3be370b17f0e1fc56d9139961411a418a1d6e6f05",
+      "bytes": 3368189,
+      "verified_manifest_members": 18,
+      "status": "PASS"
+    }
+  ],
+  "historical_archives_fingerprint_and_crc_verified": 25,
+  "historical_manifest_member_replay": "Prior C24 result only; this packaging checks historical archive digests, not new raw replay",
+  "M1A_full_local": "NOT_RECOVERED; M1A REVIEW verified",
+  "historical_source_pin": "5db09dc53c2502569d0de3e23cbd3b8e2d5d0c3cd00873685e91c40be2839f64",
+  "cross_archive_checks": "C24 returned and workspace byte-equivalent members; M1A trace identical; C17/C23/C24/C25 archive hash receipts match"
+}

@@ -1,0 +1,25 @@
+REF_AREA,period,end_period,producer_target,decision_month,decision_date,source_url,documented_endpoint_decision,movement,group
+ID,2025-01,2025-02,0.0,2025-02,2025-02-19,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_273625.aspx,True,False,Documented decision month
+ID,2025-03,2025-04,0.0,2025-04,2025-04-23,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_278425.aspx,True,False,Documented decision month
+ID,2025-05,2025-06,0.0,2025-06,2025-06-18,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2713325.aspx,True,False,Documented decision month
+ID,2025-06,2025-07,-0.25,2025-07,2025-07-16,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2715325.aspx,True,True,Documented decision month
+ID,2025-07,2025-08,-0.25,2025-08,2025-08-20,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2719425.aspx,True,True,Documented decision month
+ID,2025-09,2025-10,0.0,2025-10,2025-10-22,https://www.bi.go.id/en/publikasi/laporan/Pages/Laporan-Kebijakan-Moneter-Triwulan-III-2025.aspx,True,False,Documented decision month
+ID,2025-10,2025-11,0.0,2025-11,2025-11-19,https://www.bi.go.id/en/publikasi/laporan/Pages/TKM-November-2025.aspx,True,False,Documented decision month
+ID,2025-12,2026-01,0.0,2026-01,2026-01-21,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_281326.aspx,True,False,Documented decision month
+MY,2025-01,2025-02,0.0,,,,False,False,No documented decision month
+MY,2025-03,2025-04,0.0,,,,False,False,No documented decision month
+MY,2025-05,2025-06,0.0,,,,False,False,No documented decision month
+MY,2025-06,2025-07,-0.25,2025-07,2025-07-09,https://corpwb01.bnm.gov.my/monetary-stability/opr-decisions/-/tag/opr-2025,True,True,Documented decision month
+MY,2025-07,2025-08,0.0,,,,False,False,No documented decision month
+MY,2025-09,2025-10,0.0,,,,False,False,No documented decision month
+MY,2025-10,2025-11,0.0,2025-11,2025-11-06,https://corpwb01.bnm.gov.my/monetary-stability/opr-decisions/-/tag/opr-2025,True,False,Documented decision month
+MY,2025-12,2026-01,0.0,2026-01,2026-01-22,https://www.bnm.gov.my/news/monetary-policy-statement-46/,True,False,Documented decision month
+TH,2025-01,2025-02,-0.25,2025-02,2025-02-26,https://www.bot.or.th/en/news-and-media/news/news-20250226.html,True,True,Documented decision month
+TH,2025-03,2025-04,-0.25,2025-04,2025-04-30,https://www.bot.or.th/en/news-and-media/news/news-20250430-2.html,True,True,Documented decision month
+TH,2025-05,2025-06,0.0,2025-06,2025-06-25,https://www.bot.or.th/en/news-and-media/news/news-20250625.html,True,False,Documented decision month
+TH,2025-06,2025-07,0.0,,,,False,False,No documented decision month
+TH,2025-07,2025-08,-0.25,2025-08,2025-08-13,https://www.bot.or.th/en/news-and-media/news/mpc/news-20250813-E9UzCMig.html,True,True,Documented decision month
+TH,2025-09,2025-10,0.0,2025-10,2025-10-08,https://www.bot.or.th/en/news-and-media/news/mpc/news-20251008-3qxFSVaX.html,True,False,Documented decision month
+TH,2025-10,2025-11,0.0,,,,False,False,No documented decision month
+TH,2025-12,2026-01,0.0,,,,False,False,No documented decision month
